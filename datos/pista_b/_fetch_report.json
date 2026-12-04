@@ -1,21 +1,21 @@
 {
-  "actualizado_en": "2026-12-03T15:28:10+00:00",
+  "actualizado_en": "2026-12-04T21:18:50+00:00",
   "fuentes": {
     "FICEDA_CDMX": {
       "critical": true,
-      "filas_ultimo_fetch": 0,
+      "filas_ultimo_fetch": 80,
       "nombre": "Central de Abasto de la Ciudad de Mexico · FICEDA",
-      "ultimo_detalle": "80 filas, 0 nuevas, 80 repetidas, corte 2026-11-30",
-      "ultimo_fetch_bueno": "2026-12-03T15:28:10+00:00",
-      "ultimo_intento": "2026-12-03T15:28:10+00:00"
+      "ultimo_detalle": "80 filas, 80 nuevas, 0 repetidas, corte 2026-12-04",
+      "ultimo_fetch_bueno": "2026-12-04T21:18:50+00:00",
+      "ultimo_intento": "2026-12-04T21:18:50+00:00"
     },
     "SNIIM_FYH": {
       "critical": true,
-      "filas_ultimo_fetch": 2501,
+      "filas_ultimo_fetch": 3872,
       "nombre": "SNIIM · Secretaria de Economia, frutas y hortalizas",
-      "ultimo_detalle": "190: 744 filas, 93 nuevas, 651 repetidas · 140: 708 filas, 91 nuevas, 617 repetidas · 160: 680 filas, 85 nuevas, 595 repetidas · 141: 672 filas, 84 nuevas, 588 repetidas · 100: 640 filas, 80 nuevas, 560 repetidas · 181: 640 filas, 80 nuevas, 560 repetidas · 180: 640 filas, 80 nuevas, 560 repetidas · 33: 490 filas, 0 nuevas, 490 repetidas · 230: 621 filas, 138 nuevas, 483 repetidas · 210: 522 filas, 67 nuevas, 455 repetidas · 306: 567 filas, 126 nuevas, 441 repetidas · 301: 549 filas, 122 nuevas, 427 repetidas",
-      "ultimo_fetch_bueno": "2026-12-03T15:28:10+00:00",
-      "ultimo_intento": "2026-12-03T15:28:10+00:00"
+      "ultimo_detalle": "190: 841 filas, 190 nuevas, 651 repetidas · 140: 804 filas, 184 nuevas, 620 repetidas · 160: 765 filas, 170 nuevas, 595 repetidas · 141: 756 filas, 168 nuevas, 588 repetidas · 100: 720 filas, 160 nuevas, 560 repetidas · 181: 720 filas, 160 nuevas, 560 repetidas · 180: 720 filas, 160 nuevas, 560 repetidas · 33: 491 filas, 71 nuevas, 420 repetidas · 230: 621 filas, 69 nuevas, 552 repetidas · 210: 586 filas, 130 nuevas, 456 repetidas · 306: 567 filas, 63 nuevas, 504 repetidas · 301: 549 filas, 61 nuevas, 488 repetidas",
+      "ultimo_fetch_bueno": "2026-12-04T21:18:50+00:00",
+      "ultimo_intento": "2026-12-04T21:18:50+00:00"
     }
   }
 }
