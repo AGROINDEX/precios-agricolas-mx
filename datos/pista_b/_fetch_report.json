@@ -1,21 +1,21 @@
 {
-  "actualizado_en": "2026-12-05T21:04:01+00:00",
+  "actualizado_en": "2026-12-06T21:02:47+00:00",
   "fuentes": {
     "FICEDA_CDMX": {
       "critical": true,
       "filas_ultimo_fetch": 0,
       "nombre": "Central de Abasto de la Ciudad de Mexico · FICEDA",
       "ultimo_detalle": "80 filas, 0 nuevas, 80 repetidas, corte 2026-12-04",
-      "ultimo_fetch_bueno": "2026-12-05T21:04:01+00:00",
-      "ultimo_intento": "2026-12-05T21:04:01+00:00"
+      "ultimo_fetch_bueno": "2026-12-06T21:02:47+00:00",
+      "ultimo_intento": "2026-12-06T21:02:47+00:00"
     },
     "SNIIM_FYH": {
       "critical": true,
       "filas_ultimo_fetch": 0,
       "nombre": "SNIIM · Secretaria de Economia, frutas y hortalizas",
-      "ultimo_detalle": "190: 748 filas, 0 nuevas, 748 repetidas · 140: 716 filas, 0 nuevas, 716 repetidas · 160: 680 filas, 0 nuevas, 680 repetidas · 141: 672 filas, 0 nuevas, 672 repetidas · 100: 640 filas, 0 nuevas, 640 repetidas · 181: 640 filas, 0 nuevas, 640 repetidas · 180: 640 filas, 0 nuevas, 640 repetidas · 33: 421 filas, 0 nuevas, 421 repetidas · 230: 552 filas, 0 nuevas, 552 repetidas · 210: 520 filas, 0 nuevas, 520 repetidas · 306: 504 filas, 0 nuevas, 504 repetidas · 301: 488 filas, 0 nuevas, 488 repetidas",
-      "ultimo_fetch_bueno": "2026-12-05T21:04:01+00:00",
-      "ultimo_intento": "2026-12-05T21:04:01+00:00"
+      "ultimo_detalle": "190: 655 filas, 0 nuevas, 655 repetidas · 140: 628 filas, 0 nuevas, 628 repetidas · 160: 595 filas, 0 nuevas, 595 repetidas · 141: 588 filas, 0 nuevas, 588 repetidas · 100: 560 filas, 0 nuevas, 560 repetidas · 181: 560 filas, 0 nuevas, 560 repetidas · 180: 560 filas, 0 nuevas, 560 repetidas · 33: 351 filas, 0 nuevas, 351 repetidas · 230: 483 filas, 0 nuevas, 483 repetidas · 210: 455 filas, 0 nuevas, 455 repetidas · 306: 441 filas, 0 nuevas, 441 repetidas · 301: 427 filas, 0 nuevas, 427 repetidas",
+      "ultimo_fetch_bueno": "2026-12-06T21:02:47+00:00",
+      "ultimo_intento": "2026-12-06T21:02:47+00:00"
     }
   }
 }
